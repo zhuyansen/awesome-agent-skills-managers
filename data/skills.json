@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "source": "https://agentskillshub.top/best/skill-management-tools/",
  "kinds": [
   {
@@ -43,7 +43,7 @@
   {
    "repo_full_name": "microsoft/apm",
    "path": null,
-   "stars": 4462,
+   "stars": 4467,
    "description": "Agent Package Manager",
    "kind": "general",
    "security_grade": "safe",
@@ -53,7 +53,7 @@
   {
    "repo_full_name": "runkids/skillshare",
    "path": null,
-   "stars": 3383,
+   "stars": 3404,
    "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
    "kind": "general",
    "security_grade": "safe",
@@ -83,7 +83,7 @@
   {
    "repo_full_name": "RealZST/HarnessKit",
    "path": null,
-   "stars": 503,
+   "stars": 501,
    "description": "More than a skill manager — manage skills, MCP servers, plugins, hooks, CLIs, configs, memory & rules across every AI coding agent. 🌟 Star if you like it!",
    "kind": "general",
    "security_grade": "safe",
@@ -296,7 +296,7 @@
    "stars": 7,
    "description": "Config manager for Claude Code. One Go binary installs and updates your CLAUDE.md, rules, skills, MCP servers and plugins on every machine and project, and asks before overwriting your edits.",
    "kind": "general",
-   "security_grade": "unknown",
+   "security_grade": "caution",
    "language": "Go",
    "license": "MIT"
   },
@@ -383,7 +383,7 @@
   {
    "repo_full_name": "rohitg00/skillkit",
    "path": null,
-   "stars": 1591,
+   "stars": 1590,
    "description": "Supercharge AI coding agents with portable skills. Install, translate & share skills across Claude Code, Cursor, Codex, Copilot & 40 more",
    "kind": "cli",
    "security_grade": "safe",
@@ -443,7 +443,7 @@
   {
    "repo_full_name": "VintLin/skill-flow",
    "path": null,
-   "stars": 267,
+   "stars": 268,
    "description": "Install, manage, and share skills across every major coding agent — Claude Code, Cursor, Copilot, and more.",
    "kind": "cli",
    "security_grade": "safe",
@@ -473,7 +473,7 @@
   {
    "repo_full_name": "eljulians/skillfile",
    "path": null,
-   "stars": 184,
+   "stars": 185,
    "description": "Manage AI skills and agents like dependencies, with built-in search across 100K+ community skills. Lock versions, keep your edits on update, install to Claude Code, Codex, Cursor and more.",
    "kind": "cli",
    "security_grade": "safe",
@@ -493,7 +493,7 @@
   {
    "repo_full_name": "Soul-Brews-Studio/arra-oracle-skills-cli",
    "path": null,
-   "stars": 129,
+   "stars": 130,
    "description": "Install Oracle skills to Claude Code, OpenCode, Cursor, and 12+ AI coding agents",
    "kind": "cli",
    "security_grade": "safe",
@@ -511,16 +511,6 @@
    "license": null
   },
   {
-   "repo_full_name": "spences10/mcpick",
-   "path": null,
-   "stars": 100,
-   "description": "Vendor-neutral MCP configuration manager — one CLI to add, toggle, and audit MCP servers and skills across every AI client, with safety built in",
-   "kind": "cli",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "rolecraft-sh/rolecraft",
    "path": null,
    "stars": 99,
@@ -528,6 +518,16 @@
    "kind": "cli",
    "security_grade": "safe",
    "language": "JavaScript",
+   "license": "MIT"
+  },
+  {
+   "repo_full_name": "spences10/mcpick",
+   "path": null,
+   "stars": 99,
+   "description": "Vendor-neutral MCP configuration manager — one CLI to add, toggle, and audit MCP servers and skills across every AI client, with safety built in",
+   "kind": "cli",
+   "security_grade": "safe",
+   "language": "TypeScript",
    "license": "MIT"
   },
   {
@@ -663,7 +663,7 @@
   {
    "repo_full_name": "sbroenne/skillpm",
    "path": null,
-   "stars": 14,
+   "stars": 15,
    "description": "Package manager for Agent Skills. Built on npm.",
    "kind": "cli",
    "security_grade": "safe",
@@ -811,6 +811,16 @@
    "license": null
   },
   {
+   "repo_full_name": "akshayaggarwal99/agentskills",
+   "path": null,
+   "stars": 8,
+   "description": "CLI for browsing and installing skills from anthropics/skills",
+   "kind": "cli",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "dcodesdev/clawd",
    "path": null,
    "stars": 8,
@@ -839,16 +849,6 @@
    "security_grade": "safe",
    "language": "TypeScript",
    "license": "Apache-2.0"
-  },
-  {
-   "repo_full_name": "akshayaggarwal99/agentskills",
-   "path": null,
-   "stars": 7,
-   "description": "CLI for browsing and installing skills from anthropics/skills",
-   "kind": "cli",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
   },
   {
    "repo_full_name": "devrimcavusoglu/skern",
@@ -993,7 +993,7 @@
   {
    "repo_full_name": "activeloopai/hivemind",
    "path": null,
-   "stars": 1659,
+   "stars": 1660,
    "description": "Hivemind turns your traces into reusable skills across agents",
    "kind": "sync",
    "security_grade": "safe",
@@ -1081,6 +1081,16 @@
    "license": "NOASSERTION"
   },
   {
+   "repo_full_name": "kheif/quiver",
+   "path": null,
+   "stars": 7,
+   "description": "Skill manager for AI coding assistants: one library of agent skills, served over MCP to Claude Code, Codex, Cursor and others, in layers, with always-on skills in every session.",
+   "kind": "sync",
+   "security_grade": "safe",
+   "language": "Go",
+   "license": "Apache-2.0"
+  },
+  {
    "repo_full_name": "Naoray/scribe",
    "path": null,
    "stars": 6,
@@ -1091,19 +1101,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "kheif/quiver",
-   "path": null,
-   "stars": 6,
-   "description": "Skill manager for AI coding assistants: one library of agent skills, served over MCP to Claude Code, Codex, Cursor and others, in layers, with always-on skills in every session.",
-   "kind": "sync",
-   "security_grade": "safe",
-   "language": "Go",
-   "license": "Apache-2.0"
-  },
-  {
    "repo_full_name": "HKUDS/AgentPilot",
    "path": null,
-   "stars": 8146,
+   "stars": 8147,
    "description": "AgentPilot: Make Your Agents Move Better and Faster",
    "kind": "app",
    "security_grade": "safe",
@@ -1113,7 +1113,7 @@
   {
    "repo_full_name": "xingkongliang/skills-manager",
    "path": null,
-   "stars": 7815,
+   "stars": 7831,
    "description": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
    "kind": "app",
    "security_grade": "safe",
@@ -1123,7 +1123,7 @@
   {
    "repo_full_name": "Shpigford/chops",
    "path": null,
-   "stars": 2121,
+   "stars": 2120,
    "description": "Your AI agent skills, finally organized. A macOS app to browse, edit, and manage skills across Claude Code, Cursor, Codex, Windsurf, and Amp.",
    "kind": "app",
    "security_grade": "safe",
@@ -1133,7 +1133,7 @@
   {
    "repo_full_name": "qufei1993/skills-hub",
    "path": null,
-   "stars": 1894,
+   "stars": 1895,
    "description": "A cross-platform desktop app to manage Agent Skills in one place and sync them to multiple AI coding tools’ global skills directories — “Install once, sync everywhere”.",
    "kind": "app",
    "security_grade": "safe",
@@ -1143,7 +1143,7 @@
   {
    "repo_full_name": "skillsgate/skillsgate",
    "path": null,
-   "stars": 1463,
+   "stars": 1460,
    "description": null,
    "kind": "app",
    "security_grade": "safe",
@@ -1163,7 +1163,7 @@
   {
    "repo_full_name": "MichengAI/dsh-skills-manager",
    "path": null,
-   "stars": 621,
+   "stars": 626,
    "description": "DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH",
    "kind": "app",
    "security_grade": "safe",
@@ -1173,7 +1173,7 @@
   {
    "repo_full_name": "skillhub-club/skillhub-desktop",
    "path": null,
-   "stars": 605,
+   "stars": 599,
    "description": "One desktop to manage your agent skills",
    "kind": "app",
    "security_grade": "safe",
@@ -1213,7 +1213,7 @@
   {
    "repo_full_name": "alvinunreal/lazyskills",
    "path": null,
-   "stars": 341,
+   "stars": 340,
    "description": "mission control for agent skills",
    "kind": "app",
    "security_grade": "safe",
@@ -1243,7 +1243,7 @@
   {
    "repo_full_name": "tddworks/SkillsManager",
    "path": null,
-   "stars": 209,
+   "stars": 211,
    "description": "A macOS application for discovering, browsing, and installing skills for AI coding assistants. Manage skills for Claude Code and Codex from GitHub repositories or your local filesystem.",
    "kind": "app",
    "security_grade": "safe",
@@ -1273,7 +1273,7 @@
   {
    "repo_full_name": "khendzel/skills-janitor",
    "path": null,
-   "stars": 145,
+   "stars": 146,
    "description": "Tinder for your Claude Code skills, subagents and MCP servers. Swipe away what wastes context, scan for prompt injection, get honest token costs. Fixes what it finds and actually deletes. Zero dependencies, Claude Code + Codex.",
    "kind": "app",
    "security_grade": "safe",
@@ -1283,7 +1283,7 @@
   {
    "repo_full_name": "luochang212/skill-zoo",
    "path": null,
-   "stars": 135,
+   "stars": 136,
    "description": "All-in-One Desktop Agent Skills Utility. Welcome to the Skill Zoo, where all your skills live!",
    "kind": "app",
    "security_grade": "safe",
@@ -1443,7 +1443,7 @@
   {
    "repo_full_name": "DBAAZzz/skill-stow",
    "path": null,
-   "stars": 13,
+   "stars": 14,
    "description": "Mac app for the skills of every AI agent (Claude Code, Codex, Cursor, Gemini CLI and 28 more): security check before install, per-agent on/off, updates with a diff, usage stats. Free, offline, no telemetry.",
    "kind": "app",
    "security_grade": "safe",
@@ -1491,6 +1491,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "oliwier-xiao/agent-skills-manager",
+   "path": null,
+   "stars": 10,
+   "description": "Every skill, plugin and MCP server Claude Code, OpenCode and Codex load, in one searchable list on your Omarchy bar — with what each one costs you in tokens on every turn, and the command that invokes it. An Omarchy Quattro bar widget.",
+   "kind": "app",
+   "security_grade": "safe",
+   "language": "QML",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "wzf1997/skills-manager",
    "path": null,
    "stars": 10,
@@ -1499,16 +1509,6 @@
    "security_grade": "safe",
    "language": "TypeScript",
    "license": null
-  },
-  {
-   "repo_full_name": "oliwier-xiao/agent-skills-manager",
-   "path": null,
-   "stars": 8,
-   "description": "Every skill, plugin and MCP server Claude Code, OpenCode and Codex load, in one searchable list on your Omarchy bar — with what each one costs you in tokens on every turn, and the command that invokes it. An Omarchy Quattro bar widget.",
-   "kind": "app",
-   "security_grade": "safe",
-   "language": "QML",
-   "license": "MIT"
   },
   {
    "repo_full_name": "LLJ99999/jack-codex",
@@ -1573,7 +1573,7 @@
   {
    "repo_full_name": "phuryn/pm-skills",
    "path": null,
-   "stars": 28360,
+   "stars": 28372,
    "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
    "kind": "registry",
    "security_grade": "safe",
@@ -1583,7 +1583,7 @@
   {
    "repo_full_name": "tech-leads-club/agent-skills",
    "path": null,
-   "stars": 7220,
+   "stars": 7224,
    "description": "The secure, validated skill registry for professional AI coding agents. Extend Antigravity, Claude Code, Cursor, Copilot and more with absolute confidence.",
    "kind": "registry",
    "security_grade": "safe",
@@ -1593,7 +1593,7 @@
   {
    "repo_full_name": "davepoon/buildwithclaude",
    "path": null,
-   "stars": 3804,
+   "stars": 3809,
    "description": "A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw",
    "kind": "registry",
    "security_grade": "safe",
@@ -1603,7 +1603,7 @@
   {
    "repo_full_name": "jeremylongshore/tons-of-skills-marketplace",
    "path": null,
-   "stars": 2952,
+   "stars": 2953,
    "description": "Model-agnostic agent-skills platform with a harness-free canonical layer, verified adapters, and the ccpi package manager. Explore at tonsofskills.com.",
    "kind": "registry",
    "security_grade": "safe",
@@ -1643,7 +1643,7 @@
   {
    "repo_full_name": "zhuyansen/agent-skills-hub",
    "path": null,
-   "stars": 514,
+   "stars": 517,
    "description": "AgentSkillsHub (agentskillshub.top) — security-graded directory of open-source Claude skills, MCP servers & AI agent tools, refreshed every 8 hours",
    "kind": "registry",
    "security_grade": "safe",
@@ -1733,7 +1733,7 @@
   {
    "repo_full_name": "agent-skills-hub/agent-skills-hub",
    "path": null,
-   "stars": 138,
+   "stars": 139,
    "description": "Agent Skills Hub is a global library of AI agent skills that work across OpenClaw, Claude Code, Gemini, Cursor, Antigravity, and more.",
    "kind": "registry",
    "security_grade": "safe",
@@ -1753,7 +1753,7 @@
   {
    "repo_full_name": "existential-birds/beagle",
    "path": null,
-   "stars": 90,
+   "stars": 91,
    "description": "framework-aware skills for code review, documentation, test-plan generation, AI-writing detection, architectural analysis, and git workflows — for Python, Go, Rust, Elixir, React, Remix, and iOS/Swift. Works with Claude Code, Codex, and any agent that supports Agent Skills.",
    "kind": "registry",
    "security_grade": "safe",
@@ -1943,7 +1943,7 @@
   {
    "repo_full_name": "iflytek/skillhub",
    "path": null,
-   "stars": 5506,
+   "stars": 5504,
    "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes.",
    "kind": "team",
    "security_grade": "safe",
@@ -1953,7 +1953,7 @@
   {
    "repo_full_name": "FrancyJGLisboa/agent-skills-platform",
    "path": null,
-   "stars": 2417,
+   "stars": 2418,
    "description": "Build tested agent skills and govern their lifecycle through a user-defined marketplace: evidence, discovery, updates, rollback, quarantine, and 17-platform distribution.",
    "kind": "team",
    "security_grade": "safe",
@@ -1973,7 +1973,7 @@
   {
    "repo_full_name": "stacklok/toolhive-registry-server",
    "path": null,
-   "stars": 31,
+   "stars": 32,
    "description": "Discover, govern and control access to MCP servers and agent skills across your organization",
    "kind": "team",
    "security_grade": "safe",
