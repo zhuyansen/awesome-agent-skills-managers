@@ -49,6 +49,16 @@
   "file": "Ramtoi__skill-tree.jpg",
   "still": "Ramtoi__skill-tree.jpg"
  },
+ "SpatariuRares/agent-config-manager": {
+  "repo": "SpatariuRares/agent-config-manager",
+  "url": "https://raw.githubusercontent.com/SpatariuRares/agent-config-manager/HEAD/docs/screenshots/copy-to-agent-light.png",
+  "alt": "Copying an MCP server from Claude Code to Gemini CLI",
+  "score": -0.05,
+  "type": "image/png",
+  "bytes": 185302,
+  "file": "SpatariuRares__agent-config-manager.jpg",
+  "still": "SpatariuRares__agent-config-manager.jpg"
+ },
  "activeloopai/hivemind": {
   "repo": "activeloopai/hivemind",
   "url": "https://raw.githubusercontent.com/activeloopai/hivemind/HEAD/docs/screenshots/codebase-graph.webp",

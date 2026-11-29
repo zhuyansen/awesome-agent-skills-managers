@@ -20,6 +20,7 @@ authors and stay under the license of the project they come from. To have one re
 | `pr-pm__prpm.gif` | [pr-pm/prpm](https://github.com/pr-pm/prpm) | MIT | [source](https://raw.githubusercontent.com/pr-pm/prpm/main/packages/webapp/public/demo.gif) |
 | `Ramtoi__skill-tree.jpg` | [Ramtoi/skill-tree](https://github.com/Ramtoi/skill-tree) | Apache-2.0 | [source](https://raw.githubusercontent.com/Ramtoi/skill-tree/HEAD/docs/screenshots/library.png) |
 | `rohitg00__skillkit.jpg` | [rohitg00/skillkit](https://github.com/rohitg00/skillkit) | Apache-2.0 | [source](https://raw.githubusercontent.com/rohitg00/skillkit/HEAD/docs/img/skillkit-ui.png) |
+| `SpatariuRares__agent-config-manager.jpg` | [SpatariuRares/agent-config-manager](https://github.com/SpatariuRares/agent-config-manager) | MIT | [source](https://raw.githubusercontent.com/SpatariuRares/agent-config-manager/HEAD/docs/screenshots/copy-to-agent-light.png) |
 | `taito-project__taito.gif` | [taito-project/taito](https://github.com/taito-project/taito) | MIT | [source](https://raw.githubusercontent.com/taito-project/.github/main/assets/taito-promo.gif) |
 | `tt-a1i__skillroster.jpg` | [tt-a1i/skillroster](https://github.com/tt-a1i/skillroster) | Apache-2.0 | [source](https://raw.githubusercontent.com/tt-a1i/skillroster/HEAD/docs/assets/skillroster-hero.png) |
 | `yeasy__ask.jpg` | [yeasy/ask](https://github.com/yeasy/ask) | MIT | [source](https://raw.githubusercontent.com/yeasy/ask/HEAD/docs/images/skills.png) |
