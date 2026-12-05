@@ -89,6 +89,16 @@
   "file": "eatmoreduck__SkillManager.jpg",
   "still": "eatmoreduck__SkillManager.jpg"
  },
+ "ilang-ai/autocode": {
+  "repo": "ilang-ai/autocode",
+  "url": "https://raw.githubusercontent.com/ilang-ai/autocode/HEAD/assets/autocode-banner.png",
+  "alt": "AutoCode · You say it. AutoCode ships it.",
+  "score": -2.55,
+  "type": "image/png",
+  "bytes": 288301,
+  "file": "ilang-ai__autocode.jpg",
+  "still": "ilang-ai__autocode.jpg"
+ },
  "klubinskak/skilldex": {
   "repo": "klubinskak/skilldex",
   "url": "https://raw.githubusercontent.com/klubinskak/skilldex/HEAD/docs/screenshots/hero.png",

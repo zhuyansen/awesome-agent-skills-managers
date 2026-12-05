@@ -12,6 +12,7 @@ authors and stay under the license of the project they come from. To have one re
 | `DBAAZzz__skill-stow.jpg` | [DBAAZzz/skill-stow](https://github.com/DBAAZzz/skill-stow) | MIT | [source](https://raw.githubusercontent.com/DBAAZzz/skill-stow/HEAD/docs/screenshots/en/add.png) |
 | `Dimillian__CodexSkillManager.jpg` | [Dimillian/CodexSkillManager](https://github.com/Dimillian/CodexSkillManager) | MIT | [source](https://raw.githubusercontent.com/Dimillian/CodexSkillManager/HEAD/image.png) |
 | `eatmoreduck__SkillManager.jpg` | [eatmoreduck/SkillManager](https://github.com/eatmoreduck/SkillManager) | MIT | [source](https://raw.githubusercontent.com/eatmoreduck/SkillManager/HEAD/docs/screenshots/My%20Skills.png) |
+| `ilang-ai__autocode.jpg` | [ilang-ai/autocode](https://github.com/ilang-ai/autocode) | MIT | [source](https://raw.githubusercontent.com/ilang-ai/autocode/HEAD/assets/autocode-banner.png) |
 | `klubinskak__skilldex.jpg` | [klubinskak/skilldex](https://github.com/klubinskak/skilldex) | MIT | [source](https://raw.githubusercontent.com/klubinskak/skilldex/HEAD/docs/screenshots/hero.png) |
 | `LLJ99999__jack-codex.jpg` | [LLJ99999/jack-codex](https://github.com/LLJ99999/jack-codex) | MIT | [source](https://raw.githubusercontent.com/LLJ99999/jack-codex/HEAD/design-previews/jack-codex-react-final.png) |
 | `luml-ai__AGENTS.lock.jpg` | [luml-ai/AGENTS.lock](https://github.com/luml-ai/AGENTS.lock) | MIT | [source](https://raw.githubusercontent.com/Dataforce-Solutions/static_assets/main/luml-hero-light.png) |
