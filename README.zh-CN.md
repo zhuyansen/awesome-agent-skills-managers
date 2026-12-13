@@ -101,7 +101,7 @@
 |---|---:|---|---|
 | [microsoft/apm](https://github.com/microsoft/apm) | 4.6k | Agent 包管理器 | [SAFE](https://agentskillshub.top/skill/microsoft/apm/) |
 | [runkids/skillshare](https://github.com/runkids/skillshare) | 3.7k | 统一管理 AI 编程配置、skills、agents、rules、MCP 连接和 hooks，支持桌面应用或 CLI。 | [SAFE](https://agentskillshub.top/skill/runkids/skillshare/) |
-| [infragate/capa](https://github.com/infragate/capa) | 680 | capabilities.yaml 将 skill、工具、规则、子 agent、MCP 服务和插件接入 Cursor、Claude Code、Codex 等3… | [SAFE](https://agentskillshub.top/skill/infragate/capa/) |
+| [infragate/capa](https://github.com/infragate/capa) | 679 | capabilities.yaml 将 skill、工具、规则、子 agent、MCP 服务和插件接入 Cursor、Claude Code、Codex 等3… | [SAFE](https://agentskillshub.top/skill/infragate/capa/) |
 | [enulus/OpenPackage](https://github.com/enulus/OpenPackage) | 622 | 开源通用的 coding agent skill、agent、规则与命令整理及包管理工具。 | [SAFE](https://agentskillshub.top/skill/enulus/OpenPackage/) |
 | [RealZST/HarnessKit](https://github.com/RealZST/HarnessKit) | 519 | 不只是 skill 管理器：跨 AI coding agent 管理 skill、MCP servers、plugins、hooks、CLIs、configs… | [SAFE](https://agentskillshub.top/skill/RealZST/HarnessKit/) |
 | [neiii/bridle](https://github.com/neiii/bridle) | 443 | Agent 运行框架的 TUI/CLI 配置管理器（Amp、Claude Code、Opencode、Goose、Copilot CLI、Crush、Droi… | [SAFE](https://agentskillshub.top/skill/neiii/bridle/) |
@@ -156,9 +156,9 @@
 | [knoxgraeme/skillfish](https://github.com/knoxgraeme/skillfish) | 333 | AI 编程 agent 的 skill 管理器，跨 Claude Code、Cursor、Copilot 等安装、更新和同步 skill。 | [SAFE](https://agentskillshub.top/skill/knoxgraeme/skillfish/) |
 | [VintLin/skill-flow](https://github.com/VintLin/skill-flow) | 272 | 安装、管理并在 Claude Code、Cursor、Copilot 等编码 agent 间共享 skill。 | [SAFE](https://agentskillshub.top/skill/VintLin/skill-flow/) |
 | [shenysun/skills-manager](https://github.com/shenysun/skills-manager) | 246 | Skills Manager：从对话管理 agent skill，支持安装、导入、分发、更新和补全来源信息；适用于 Claude Code、Codex、Cur… | [SAFE](https://agentskillshub.top/skill/shenysun/skills-manager/) |
-| [Karanjot786/agent-skills-cli](https://github.com/Karanjot786/agent-skills-cli) | 195 | Agent Skills 通用 CLI：从 SkillsMP 获取并同步到 Cursor、Claude Code、GitHub Copilot、OpenAI… | [SAFE](https://agentskillshub.top/skill/Karanjot786/agent-skills-cli/) |
+| [Karanjot786/agent-skills-cli](https://github.com/Karanjot786/agent-skills-cli) | 196 | Agent Skills 通用 CLI：从 SkillsMP 获取并同步到 Cursor、Claude Code、GitHub Copilot、OpenAI… | [SAFE](https://agentskillshub.top/skill/Karanjot786/agent-skills-cli/) |
 | [eljulians/skillfile](https://github.com/eljulians/skillfile) | 186 | 搜索 110K+ 社区 skills，以声明式方式安装和跟踪，并部署到 Claude Code、Codex、Cursor、Antigravity 等 AI 编… | [SAFE](https://agentskillshub.top/skill/eljulians/skillfile/) |
-| [LobsterTrap/lola](https://github.com/LobsterTrap/lola) | 136 | Lola 可将 AI Context Modules 或 skill 打包，供多个 AI 助手使用。编写一次 skill，到处运行。 | [SAFE](https://agentskillshub.top/skill/LobsterTrap/lola/) |
+| [LobsterTrap/lola](https://github.com/LobsterTrap/lola) | 138 | Lola 可将 AI Context Modules 或 skill 打包，供多个 AI 助手使用。编写一次 skill，到处运行。 | [SAFE](https://agentskillshub.top/skill/LobsterTrap/lola/) |
 | [Soul-Brews-Studio/arra-oracle-skills-cli](https://github.com/Soul-Brews-Studio/arra-oracle-skills-cli) | 133 | 将 Oracle skills 安装到 Claude Code、OpenCode、Cursor 和 12+ 个 AI 编程代理 | [SAFE](https://agentskillshub.top/skill/Soul-Brews-Studio/arra-oracle-skills-cli/) |
 | [jacob-bd/universal-skills-manager](https://github.com/jacob-bd/universal-skills-manager) | 115 | AI 编程助手技能管理器：从 SkillsMP.com、SkillHub 和 ClawHub 发现、安装、同步 skill，支持 12 种 AI 工具及安全扫… | [SAFE](https://agentskillshub.top/skill/jacob-bd/universal-skills-manager/) |
 | [ilang-ai/autocode](https://github.com/ilang-ai/autocode) | 109 | AutoCode：7阶段11个skill从创意到上线，原生支持Claude Code、Codex、Antigravity、Cursor，iLang v5.0驱动 | [SAFE](https://agentskillshub.top/skill/ilang-ai/autocode/) |
@@ -252,7 +252,7 @@
 | [qufei1993/skills-hub](https://github.com/qufei1993/skills-hub) | 1.9k | 跨平台桌面应用，集中管理 Agent Skills，并同步到多个 AI 编程工具的全局 skills 目录 | [SAFE](https://agentskillshub.top/skill/qufei1993/skills-hub/) |
 | [skillsgate/skillsgate](https://github.com/skillsgate/skillsgate) | 1.5k | macOS≤0.7.0请手动更新：升级器可能无法重启且架构错误。0.7.2下载对应DMG：Apple Silicon选arm64，Intel选.dmg，将Sk… | [SAFE](https://agentskillshub.top/skill/skillsgate/skillsgate/) |
 | [Dimillian/CodexSkillManager](https://github.com/Dimillian/CodexSkillManager) | 1.4k | 用于管理 Codex skills 的 macOS 应用 | [SAFE](https://agentskillshub.top/skill/Dimillian/CodexSkillManager/) |
-| [MichengAI/dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager) | 667 | DSH Skills Manager：在 DeepSeek Harness 中加载并安全管理本机 Agent Skills | [SAFE](https://agentskillshub.top/skill/MichengAI/dsh-skills-manager/) |
+| [MichengAI/dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager) | 671 | DSH Skills Manager：在 DeepSeek Harness 中加载并安全管理本机 Agent Skills | [SAFE](https://agentskillshub.top/skill/MichengAI/dsh-skills-manager/) |
 | [skillhub-club/skillhub-desktop](https://github.com/skillhub-club/skillhub-desktop) | 600 | One desktop to manage your agent skills | [SAFE](https://agentskillshub.top/skill/skillhub-club/skillhub-desktop/) |
 | [buzhangsan/skills-manager-client](https://github.com/buzhangsan/skills-manager-client) | 501 | Skill Manager：管理 Claude Code Skills 的桌面应用，支持浏览、安装、导入和安全扫描。 | [SAFE](https://agentskillshub.top/skill/buzhangsan/skills-manager-client/) |
 | [yibie/skills-manager](https://github.com/yibie/skills-manager) | 477 | 用于在 Claude Code、Cursor、Copilot CLI、Codex、Gemini CLI 等编程 agent 间管理 skill 的原生 mac… | [SAFE](https://agentskillshub.top/skill/yibie/skills-manager/) |
@@ -317,7 +317,7 @@
 | [ahmedasmar/devops-claude-skills](https://github.com/ahmedasmar/devops-claude-skills) | 207 | 面向 DevOps 工作流的 Claude Code skill 市场 | [SAFE](https://agentskillshub.top/skill/ahmedasmar/devops-claude-skills/) |
 | [ARPAHLS/skillware](https://github.com/ARPAHLS/skillware) | 201 | 用于机器的模块化、自包含 skill 管理 Python 框架。 | [SAFE](https://agentskillshub.top/skill/ARPAHLS/skillware/) |
 | [AElfProject/aelf-skills](https://github.com/AElfProject/aelf-skills) | 182 | 统一的 aelf skills 中心，用于 OpenClaw、Codex、Cursor 和 Claude Code 的发现、路由、引导和健康检查。 | [SAFE](https://agentskillshub.top/skill/AElfProject/aelf-skills/) |
-| [agent-skills-hub/agent-skills-hub](https://github.com/agent-skills-hub/agent-skills-hub) | 149 | AI agent 技能库，适用于 OpenClaw、Claude Code、Gemini、Cursor、Antigravity 等平台。 | [SAFE](https://agentskillshub.top/skill/agent-skills-hub/agent-skills-hub/) |
+| [agent-skills-hub/agent-skills-hub](https://github.com/agent-skills-hub/agent-skills-hub) | 151 | AI agent 技能库，适用于 OpenClaw、Claude Code、Gemini、Cursor、Antigravity 等平台。 | [SAFE](https://agentskillshub.top/skill/agent-skills-hub/agent-skills-hub/) |
 | [obie/skills](https://github.com/obie/skills) | 101 | Claude Code skill 市场：用于开发工作流的 skill | [SAFE](https://agentskillshub.top/skill/obie/skills/) |
 | [existential-birds/beagle](https://github.com/existential-birds/beagle) | 92 | Agent Skills：多语言/框架代码审查、文档、测试计划、AI写作检测、架构分析、Git工作流，支持 Claude Code、Codex 等 agent | [SAFE](https://agentskillshub.top/skill/existential-birds/beagle/) |
 | [zeroclaw-labs/zeroclaw-skills](https://github.com/zeroclaw-labs/zeroclaw-skills) | 70 | ZeroClaw 官方 skill 注册库：社区贡献的 AI agent skill、工具和工作流 | [SAFE](https://agentskillshub.top/skill/zeroclaw-labs/zeroclaw-skills/) |
@@ -334,8 +334,8 @@
 | [cobibean/shared-skills-registry-mcp](https://github.com/cobibean/shared-skills-registry-mcp) | 9 | 用于可复用 AI-agent skill 的自托管注册表、仪表板和 MCP 接口。 | [SAFE](https://agentskillshub.top/skill/cobibean/shared-skills-registry-mcp/) |
 | [hgflima/harness-lab](https://github.com/hgflima/harness-lab) | 9 | Claude Code 的 AI agent harness 公共精选注册表，支持浏览、安装和管理 skill、command、agent、hook。 | [SAFE](https://agentskillshub.top/skill/hgflima/harness-lab/) |
 | [nodemode-dev/formskills](https://github.com/nodemode-dev/formskills) | 9 | 汇集FormAI应用的agent skill，可查看、下载、编辑并安装到Claude Code、Codex或Cursor，本地运行免账号，GPL-3.0开源。 | [SAFE](https://agentskillshub.top/skill/nodemode-dev/formskills/) |
+| [broomva/skills](https://github.com/broomva/skills) | 8 | 遵循agentskills.io规范的skills仓库，支持Claude Code/Codex/Cursor/Gemini CLI/Goose/Copilot | [SAFE](https://agentskillshub.top/skill/broomva/skills/) |
 | [nirholas/x402-skill-registry](https://github.com/nirholas/x402-skill-registry) | 8 | 可搜索的 x402 付费 agent skill 注册表：用签名条目注册，agent 按查询搜索。每个条目支持 Base 和 Solana 上的 USDC。 | [SAFE](https://agentskillshub.top/skill/nirholas/x402-skill-registry/) |
-| [broomva/skills](https://github.com/broomva/skills) | 7 | 遵循agentskills.io规范的skills仓库，支持Claude Code/Codex/Cursor/Gemini CLI/Goose/Copilot | [SAFE](https://agentskillshub.top/skill/broomva/skills/) |
 | [Bilal140202/the-lord-of-the-skills](https://github.com/Bilal140202/the-lord-of-the-skills) | 6 | AI agent skills 安装器：pip install lotr-skills，支持 Claude Code、Cursor、Codex | [SAFE](https://agentskillshub.top/skill/Bilal140202/the-lord-of-the-skills/) |
 | [latestaiagents/agent-skills](https://github.com/latestaiagents/agent-skills) | 6 | AI agent skill 和插件市场，涵盖开发、生产力、运营、营销等领域 | [SAFE](https://agentskillshub.top/skill/latestaiagents/agent-skills/) |
 | [terrylica/cc-skills](https://github.com/terrylica/cc-skills) | 0 | Claude Code Skills Marketplace：ADR 驱动开发、DevOps 自动化、ClickHouse 管理、语义化版本和效率工作流插件与… | [SAFE](https://agentskillshub.top/skill/terrylica/cc-skills/) |
@@ -367,4 +367,4 @@
 
 ---
 
-机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-12。
+机器可读版本:[`data/skills.json`](data/skills.json)。生成于 2026-12-13。
