@@ -159,6 +159,16 @@
   "file": "rohitg00__skillkit.jpg",
   "still": "rohitg00__skillkit.jpg"
  },
+ "skillmds/SkillMD": {
+  "repo": "skillmds/SkillMD",
+  "url": "https://skillmd.com/brand/banner.png",
+  "alt": "SkillMD — the open registry of Agent Skills",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 14230,
+  "file": "skillmds__SkillMD.jpg",
+  "still": "skillmds__SkillMD.jpg"
+ },
  "taito-project/taito": {
   "repo": "taito-project/taito",
   "url": "https://raw.githubusercontent.com/taito-project/.github/main/assets/taito-promo.gif",
