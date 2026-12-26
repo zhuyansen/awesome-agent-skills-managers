@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md)
 
-Open-source tools to **find, install, sync and organize agent skills** across Claude Code, Codex, Cursor and other coding agents: CLI installers, desktop apps, registries, team tools. 202 repos, each one read and security-graded by [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top).
+Open-source tools to **find, install, sync and organize agent skills** across Claude Code, Codex, Cursor and other coding agents: CLI installers, desktop apps, registries, team tools. 203 repos, each one read and security-graded by [AgentSkillsHub (agentskillshub.top)](https://agentskillshub.top).
 
 Live page with filters: **[https://agentskillshub.top/best/skill-management-tools/](https://agentskillshub.top/best/skill-management-tools/)** · refreshed every 8 hours
 
@@ -29,7 +29,7 @@ Whichever you pick: 12 of 14 installed a skill with a curl | sh script without s
 <table>
 <tr>
 <td align="center" valign="top" width="33%"><b>🧱 All-in-one Claude skills managers</b><br><sub>34 repos</sub><br><br><a href="https://github.com/pr-pm/prpm"><img src="assets/previews/pr-pm__prpm.gif" width="260" alt="pr-pm/prpm"></a><br><sub>Managers of whole agent setups: skills, MCP servers, prompts and settings.</sub><br><a href="#type-general"><b>View the list →</b></a></td>
-<td align="center" valign="top" width="33%"><b>⌨️ Claude skills CLI installers</b><br><sub>67 repos</sub><br><br><a href="https://github.com/777genius/universal-agent-plugins"><img src="assets/previews/777genius__universal-agent-plugins.jpg" width="260" alt="777genius/universal-agent-plugins"></a><br><sub>Add, remove and update skills from a terminal.</sub><br><a href="#type-cli"><b>View the list →</b></a></td>
+<td align="center" valign="top" width="33%"><b>⌨️ Claude skills CLI installers</b><br><sub>68 repos</sub><br><br><a href="https://github.com/777genius/universal-agent-plugins"><img src="assets/previews/777genius__universal-agent-plugins.jpg" width="260" alt="777genius/universal-agent-plugins"></a><br><sub>Add, remove and update skills from a terminal.</sub><br><a href="#type-cli"><b>View the list →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🔄 Claude skills sync across agents</b><br><sub>11 repos</sub><br><br><a href="https://github.com/activeloopai/hivemind"><img src="assets/previews/activeloopai__hivemind.jpg" width="260" alt="activeloopai/hivemind"></a><br><sub>One skill folder shared by several agents or machines.</sub><br><a href="#type-sync"><b>View the list →</b></a></td>
 </tr>
 <tr>
@@ -43,7 +43,7 @@ Whichever you pick: 12 of 14 installed a skill with a curl | sh script without s
 
 - [🧪 Tested end to end](#tested)
 - [🧱 All-in-one Claude skills managers](#type-general) (34)
-- [⌨️ Claude skills CLI installers](#type-cli) (67)
+- [⌨️ Claude skills CLI installers](#type-cli) (68)
 - [🔄 Claude skills sync across agents](#type-sync) (11)
 - [🖥 Claude skills manager apps](#type-app) (47)
 - [🔎 Claude skills registries & marketplaces](#type-registry) (38)
@@ -100,9 +100,9 @@ On 2026-10-09 we ran 16 of these tools; 14 could be judged. Each got the same jo
 | Repo | Stars | What it does | Security |
 |---|---:|---|---|
 | [microsoft/apm](https://github.com/microsoft/apm) | 4.7k | Agent Package Manager | [SAFE](https://agentskillshub.top/skill/microsoft/apm/) |
-| [runkids/skillshare](https://github.com/runkids/skillshare) | 3.8k | 📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing. | [SAFE](https://agentskillshub.top/skill/runkids/skillshare/) |
-| [infragate/capa](https://github.com/infragate/capa) | 682 | One capabilities.yaml wires skills, tools, rules, sub-agents, MCP servers, and plugins into Cursor, Claude Code, Codex, Windsurf, GitHub Copilot, and… | [SAFE](https://agentskillshub.top/skill/infragate/capa/) |
-| [enulus/OpenPackage](https://github.com/enulus/OpenPackage) | 620 | The open, universal, coding agent skills, agents, rules, and commands organizer and package manager. | [SAFE](https://agentskillshub.top/skill/enulus/OpenPackage/) |
+| [runkids/skillshare](https://github.com/runkids/skillshare) | 3.9k | 📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing. | [SAFE](https://agentskillshub.top/skill/runkids/skillshare/) |
+| [infragate/capa](https://github.com/infragate/capa) | 681 | One capabilities.yaml wires skills, tools, rules, sub-agents, MCP servers, and plugins into Cursor, Claude Code, Codex, Windsurf, GitHub Copilot, and… | [SAFE](https://agentskillshub.top/skill/infragate/capa/) |
+| [enulus/OpenPackage](https://github.com/enulus/OpenPackage) | 621 | The open, universal, coding agent skills, agents, rules, and commands organizer and package manager. | [SAFE](https://agentskillshub.top/skill/enulus/OpenPackage/) |
 | [RealZST/HarnessKit](https://github.com/RealZST/HarnessKit) | 530 | More than a skill manager — manage skills, MCP servers, plugins, hooks, CLIs, configs, memory & rules across every AI coding agent. 🌟 Star if you lik… | [SAFE](https://agentskillshub.top/skill/RealZST/HarnessKit/) |
 | [neiii/bridle](https://github.com/neiii/bridle) | 443 | TUI / CLI config manager for agentic harnesses (Amp, Claude Code, Opencode, Goose, Copilot CLI, Crush, Droid) | [SAFE](https://agentskillshub.top/skill/neiii/bridle/) |
 | [pivoshenko/kasetto](https://github.com/pivoshenko/kasetto) | 225 | 📼 Declarative AI agent environment manager, written in Rust | [SAFE](https://agentskillshub.top/skill/pivoshenko/kasetto/) |
@@ -156,8 +156,8 @@ On 2026-10-09 we ran 16 of these tools; 14 could be judged. Each got the same jo
 | [VintLin/skill-flow](https://github.com/VintLin/skill-flow) | 270 | Install, manage, and share skills across every major coding agent — Claude Code, Cursor, Copilot, and more. | [SAFE](https://agentskillshub.top/skill/VintLin/skill-flow/) |
 | [shenysun/skills-manager](https://github.com/shenysun/skills-manager) | 225 | CLI-first hub for agent skills: one npx install, manage in chat, distribute to 70+ agents | [SAFE](https://agentskillshub.top/skill/shenysun/skills-manager/) |
 | [Karanjot786/agent-skills-cli](https://github.com/Karanjot786/agent-skills-cli) | 197 | Install, update and manage AI agent skills across 45 coding agents from one CLI. Sources: marketplace, GitHub, private Git and npm. | [SAFE](https://agentskillshub.top/skill/Karanjot786/agent-skills-cli/) |
-| [eljulians/skillfile](https://github.com/eljulians/skillfile) | 188 | Manage AI skills and agents like dependencies, with built-in search across 100K+ community skills. Lock versions, keep your edits on update, install… | [SAFE](https://agentskillshub.top/skill/eljulians/skillfile/) |
-| [LobsterTrap/lola](https://github.com/LobsterTrap/lola) | 139 | Lola is able to package AI Context Modules or skills into a distributed package to be supported across multiple AI assistants. Think of your skill as… | [SAFE](https://agentskillshub.top/skill/LobsterTrap/lola/) |
+| [eljulians/skillfile](https://github.com/eljulians/skillfile) | 187 | Manage AI skills and agents like dependencies, with built-in search across 100K+ community skills. Lock versions, keep your edits on update, install… | [SAFE](https://agentskillshub.top/skill/eljulians/skillfile/) |
+| [LobsterTrap/lola](https://github.com/LobsterTrap/lola) | 138 | Lola is able to package AI Context Modules or skills into a distributed package to be supported across multiple AI assistants. Think of your skill as… | [SAFE](https://agentskillshub.top/skill/LobsterTrap/lola/) |
 | [Soul-Brews-Studio/arra-oracle-skills-cli](https://github.com/Soul-Brews-Studio/arra-oracle-skills-cli) | 133 | Install Oracle skills to Claude Code, OpenCode, Cursor, and 12+ AI coding agents | [SAFE](https://agentskillshub.top/skill/Soul-Brews-Studio/arra-oracle-skills-cli/) |
 | [jacob-bd/universal-skills-manager](https://github.com/jacob-bd/universal-skills-manager) | 115 |  | [SAFE](https://agentskillshub.top/skill/jacob-bd/universal-skills-manager/) |
 | [ilang-ai/autocode](https://github.com/ilang-ai/autocode) | 109 | You say it. AutoCode ships it. 11 skills across 7 stages from idea or product study to live URL. Native setup for Claude Code, Codex, Antigravity & C… | [SAFE](https://agentskillshub.top/skill/ilang-ai/autocode/) |
@@ -206,13 +206,14 @@ On 2026-10-09 we ran 16 of these tools; 14 could be judged. Each got the same jo
 | [soulsteads/soulsteads-agent-skillstore](https://github.com/soulsteads/soulsteads-agent-skillstore) | 6 | Review and share versioned AI agent skills. Preview changes before installing, roll back to a previous version, and use a shared registry or local ba… | [SAFE](https://agentskillshub.top/skill/soulsteads/soulsteads-agent-skillstore/) |
 | [AruneshSingh/konstruct](https://github.com/AruneshSingh/konstruct) | 5 | Package manager for AI agent skills. | [SAFE](https://agentskillshub.top/skill/AruneshSingh/konstruct/) |
 | [Bind/skillz.sh](https://github.com/Bind/skillz.sh) | 5 | agent skills manager | [SAFE](https://agentskillshub.top/skill/Bind/skillz.sh/) |
-| [DevanshSharmaT-T/AI-Skill-Manager](https://github.com/DevanshSharmaT-T/AI-Skill-Manager) | 5 | Package manager for AI agent skills (SKILL.md). Install, share and publish skills for Claude Code, Cursor, GitHub Copilot, Gemini CLI, Codex and Zed… | [CAUTION](https://agentskillshub.top/skill/DevanshSharmaT-T/AI-Skill-Manager/) |
+| [DevanshSharmaT-T/AI-Skill-Manager](https://github.com/DevanshSharmaT-T/AI-Skill-Manager) | 5 | Athenaeum Package manager for AI agent skills (SKILL.md). Install, share and publish skills for Claude Code, Cursor, GitHub Copilot, Gemini CLI, Code… | [CAUTION](https://agentskillshub.top/skill/DevanshSharmaT-T/AI-Skill-Manager/) |
 | [Pandemonium-Research/Skilldex](https://github.com/Pandemonium-Research/Skilldex) | 5 | Package manager and registry for skill packages - install, validate, score, and publish .skill packages with Code Harness integration via MCP | [CAUTION](https://agentskillshub.top/skill/Pandemonium-Research/Skilldex/) |
 | [SoonIter/skills-package-manager](https://github.com/SoonIter/skills-package-manager) | 5 | A package manager for agent skills — manage, install, and link skills `npx skills-package-manager` | [SAFE](https://agentskillshub.top/skill/SoonIter/skills-package-manager/) |
 | [VictorTomaili/skill-cli](https://github.com/VictorTomaili/skill-cli) | 5 | Cross-agent skill manager — one global store, clean agent folders, activation via skill.config. Works with Claude Code, Codex, Cursor & Gemini. | [SAFE](https://agentskillshub.top/skill/VictorTomaili/skill-cli/) |
 | [Xaviw/skills-manager](https://github.com/Xaviw/skills-manager) | 5 | Agent skills manager: Centralized maintenance, on-demand installation, and automatic synchronization. | [SAFE](https://agentskillshub.top/skill/Xaviw/skills-manager/) |
 | [sunix/diderot](https://github.com/sunix/diderot) | 5 | Package manager for AI agent skills — Helm-style manifests and lockfiles over git and OCI registry sources | [SAFE](https://agentskillshub.top/skill/sunix/diderot/) |
 | [tsvelovskiysv/claude-skill-router](https://github.com/tsvelovskiysv/claude-skill-router) | 5 | Semantic router for Claude Code Agent Skills — finds and installs the right skills for your project from a 65k catalog. | [SAFE](https://agentskillshub.top/skill/tsvelovskiysv/claude-skill-router/) |
+| [yxdwind/skillshuttle](https://github.com/yxdwind/skillshuttle) | 5 | Skillshuttle (askill) - cross-platform skill manager for 14 domestic AI agent products. One central repo, linked everywhere. | [SAFE](https://agentskillshub.top/skill/yxdwind/skillshuttle/) |
 | [EfanWang/skills-manager](https://github.com/EfanWang/skills-manager) | 0 | Manage, install, update, and trace agent skills (Claude Code, Cursor, Codex CLI) | [SAFE](https://agentskillshub.top/skill/EfanWang/skills-manager/) |
 
 <a id="type-sync"></a>
@@ -253,18 +254,18 @@ On 2026-10-09 we ran 16 of these tools; 14 could be judged. Each got the same jo
 | [qufei1993/skills-hub](https://github.com/qufei1993/skills-hub) | 1.9k | A cross-platform desktop app to manage Agent Skills in one place and sync them to multiple AI coding tools’ global skills directories — “Install once… | [SAFE](https://agentskillshub.top/skill/qufei1993/skills-hub/) |
 | [skillsgate/skillsgate](https://github.com/skillsgate/skillsgate) | 1.5k |  | [SAFE](https://agentskillshub.top/skill/skillsgate/skillsgate/) |
 | [Dimillian/CodexSkillManager](https://github.com/Dimillian/CodexSkillManager) | 1.4k | macOS app to manage your Codex skills | [SAFE](https://agentskillshub.top/skill/Dimillian/CodexSkillManager/) |
-| [MichengAI/dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager) | 703 | DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH | [SAFE](https://agentskillshub.top/skill/MichengAI/dsh-skills-manager/) |
+| [MichengAI/dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager) | 705 | DSH Skills Manager — 在 DeepSeek Harness 中统一加载并安全管理本机 Agent Skills · Load and safely manage local Agent Skills in DSH | [SAFE](https://agentskillshub.top/skill/MichengAI/dsh-skills-manager/) |
 | [skillhub-club/skillhub-desktop](https://github.com/skillhub-club/skillhub-desktop) | 602 | One desktop to manage your agent skills | [SAFE](https://agentskillshub.top/skill/skillhub-club/skillhub-desktop/) |
 | [buzhangsan/skills-manager-client](https://github.com/buzhangsan/skills-manager-client) | 500 |  | [SAFE](https://agentskillshub.top/skill/buzhangsan/skills-manager-client/) |
 | [yibie/skills-manager](https://github.com/yibie/skills-manager) | 481 | A native macOS app to manage skills across coding agents — Claude Code, Cursor, Copilot CLI, Codex, Gemini CLI | [SAFE](https://agentskillshub.top/skill/yibie/skills-manager/) |
 | [bruc3van/agent-skills-guard](https://github.com/bruc3van/agent-skills-guard) | 391 | 一款提供Agent Skills安全扫描和可视化管理的桌面应用 \| A desktop application that provides security scanning and visual management for Agent Skills. | [SAFE](https://agentskillshub.top/skill/bruc3van/agent-skills-guard/) |
 | [alvinunreal/lazyskills](https://github.com/alvinunreal/lazyskills) | 345 | mission control for agent skills | [SAFE](https://agentskillshub.top/skill/alvinunreal/lazyskills/) |
 | [what1f/kitter](https://github.com/what1f/kitter) | 317 | A simple, lightweight Skill manager built in Rust. One library, just the Skills each project needs. | [SAFE](https://agentskillshub.top/skill/what1f/kitter/) |
-| [chrlsio/agent-skills](https://github.com/chrlsio/agent-skills) | 295 | Lightweight, high-performance cross-platform desktop app to browse, sync, and manage AI agent skills across Claude Code, Cursor, Gemini CLI, Copilot,… | [SAFE](https://agentskillshub.top/skill/chrlsio/agent-skills/) |
-| [tddworks/SkillsManager](https://github.com/tddworks/SkillsManager) | 210 | A macOS application for discovering, browsing, and installing skills for AI coding assistants. Manage skills for Claude Code and Codex from GitHub re… | [SAFE](https://agentskillshub.top/skill/tddworks/SkillsManager/) |
+| [chrlsio/agent-skills](https://github.com/chrlsio/agent-skills) | 294 | Lightweight, high-performance cross-platform desktop app to browse, sync, and manage AI agent skills across Claude Code, Cursor, Gemini CLI, Copilot,… | [SAFE](https://agentskillshub.top/skill/chrlsio/agent-skills/) |
+| [tddworks/SkillsManager](https://github.com/tddworks/SkillsManager) | 209 | A macOS application for discovering, browsing, and installing skills for AI coding assistants. Manage skills for Claude Code and Codex from GitHub re… | [SAFE](https://agentskillshub.top/skill/tddworks/SkillsManager/) |
 | [scottcwy/skill-kits](https://github.com/scottcwy/skill-kits) | 203 | Skill-kits is a zero-dependency, single-binary AI Agent Skills management tool for any LLM and multi-agent workflows. | [SAFE](https://agentskillshub.top/skill/scottcwy/skill-kits/) |
 | [Rito-w/skills-manager](https://github.com/Rito-w/skills-manager) | 197 | A cross-platform skills manager for AI IDEs. Search marketplace, download locally, and install to Claude, Cursor, Windsurf, and more with one click. | [SAFE](https://agentskillshub.top/skill/Rito-w/skills-manager/) |
-| [khendzel/skills-janitor](https://github.com/khendzel/skills-janitor) | 168 | Tinder for your Claude Code skills, subagents and MCP servers. Swipe away what wastes context, scan for prompt injection, get honest token costs. Fix… | [SAFE](https://agentskillshub.top/skill/khendzel/skills-janitor/) |
+| [khendzel/skills-janitor](https://github.com/khendzel/skills-janitor) | 169 | Tinder for your Claude Code skills, subagents and MCP servers. Swipe away what wastes context, scan for prompt injection, get honest token costs. Fix… | [SAFE](https://agentskillshub.top/skill/khendzel/skills-janitor/) |
 | [luochang212/skill-zoo](https://github.com/luochang212/skill-zoo) | 139 | All-in-One Desktop Agent Skills Utility. Welcome to the Skill Zoo, where all your skills live! | [SAFE](https://agentskillshub.top/skill/luochang212/skill-zoo/) |
 | [liuxingqitd/skills-hub](https://github.com/liuxingqitd/skills-hub) | 83 | A local dashboard to manage AI coding agent skills — sync, install, and organize skills across OpenClaw, Cursor, Claude Code, and more. | [SAFE](https://agentskillshub.top/skill/liuxingqitd/skills-hub/) |
 | [klubinskak/skilldex](https://github.com/klubinskak/skilldex) | 81 | Skilldex is a local-first desktop dashboard for developers to discover, organize, and favourite their agent skills across global, project, and repo s… | [SAFE](https://agentskillshub.top/skill/klubinskak/skilldex/) |
@@ -313,7 +314,7 @@ On 2026-10-09 we ran 16 of these tools; 14 could be judged. Each got the same jo
 | [Leon-Drq/openagentskill](https://github.com/Leon-Drq/openagentskill) | 378 | The skill layer for AI agents: npm for AI Agent Skills. | [SAFE](https://agentskillshub.top/skill/Leon-Drq/openagentskill/) |
 | [modu-ai/cowork-plugins](https://github.com/modu-ai/cowork-plugins) | 323 | 비개발자를 위한 한국 실무 AI 코워커 패밀리 — Claude Cowork·ChatGPT Work에서 /project 한 번으로 시작 | [SAFE](https://agentskillshub.top/skill/modu-ai/cowork-plugins/) |
 | [buzhangsan/skill-manager](https://github.com/buzhangsan/skill-manager) | 322 |  | [SAFE](https://agentskillshub.top/skill/buzhangsan/skill-manager/) |
-| [PramodDutta/qaskills](https://github.com/PramodDutta/qaskills) | 259 | QA Skills Directory QA Skills is a curated directory of testing-specific skills for AI coding agents (Claude Code, Cursor, Copilot, etc.). | [SAFE](https://agentskillshub.top/skill/PramodDutta/qaskills/) |
+| [PramodDutta/qaskills](https://github.com/PramodDutta/qaskills) | 260 | QA Skills Directory QA Skills is a curated directory of testing-specific skills for AI coding agents (Claude Code, Cursor, Copilot, etc.). | [SAFE](https://agentskillshub.top/skill/PramodDutta/qaskills/) |
 | [nextlevelbuilder/skillx](https://github.com/nextlevelbuilder/skillx) | 214 | SkillX.sh — The Only Skill That Your AI Agent Needs. AI agent skills marketplace with semantic search, leaderboard, ratings, and CLI. | [SAFE](https://agentskillshub.top/skill/nextlevelbuilder/skillx/) |
 | [ahmedasmar/devops-claude-skills](https://github.com/ahmedasmar/devops-claude-skills) | 211 | A Claude Code Skills Marketplace for DevOps workflows | [SAFE](https://agentskillshub.top/skill/ahmedasmar/devops-claude-skills/) |
 | [ARPAHLS/skillware](https://github.com/ARPAHLS/skillware) | 204 | Tested Python tool bundles for LLM agents. One skill for any model, executable code instead of markdown. | [SAFE](https://agentskillshub.top/skill/ARPAHLS/skillware/) |
@@ -368,4 +369,4 @@ Open an issue with the GitHub URL. It goes through the same review as every entr
 
 ---
 
-Machine-readable copy: [`data/skills.json`](data/skills.json). Generated 2026-12-25.
+Machine-readable copy: [`data/skills.json`](data/skills.json). Generated 2026-12-26.

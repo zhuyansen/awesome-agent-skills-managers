@@ -198,5 +198,15 @@
   "bytes": 496708,
   "file": "yeasy__ask.jpg",
   "still": "yeasy__ask.jpg"
+ },
+ "yxdwind/skillshuttle": {
+  "repo": "yxdwind/skillshuttle",
+  "url": "https://raw.githubusercontent.com/yxdwind/skillshuttle/HEAD/docs/demo.gif",
+  "alt": "Demo",
+  "score": 4.55,
+  "type": "image/gif",
+  "bytes": 391977,
+  "file": "yxdwind__skillshuttle.gif",
+  "still": "yxdwind__skillshuttle.jpg"
  }
 }

@@ -26,3 +26,4 @@ authors and stay under the license of the project they come from. To have one re
 | `taito-project__taito.gif` | [taito-project/taito](https://github.com/taito-project/taito) | MIT | [source](https://raw.githubusercontent.com/taito-project/.github/main/assets/taito-promo.gif) |
 | `tt-a1i__skillroster.jpg` | [tt-a1i/skillroster](https://github.com/tt-a1i/skillroster) | Apache-2.0 | [source](https://raw.githubusercontent.com/tt-a1i/skillroster/HEAD/docs/assets/skillroster-hero.png) |
 | `yeasy__ask.jpg` | [yeasy/ask](https://github.com/yeasy/ask) | MIT | [source](https://raw.githubusercontent.com/yeasy/ask/HEAD/docs/images/skills.png) |
+| `yxdwind__skillshuttle.gif` | [yxdwind/skillshuttle](https://github.com/yxdwind/skillshuttle) | MIT | [source](https://raw.githubusercontent.com/yxdwind/skillshuttle/HEAD/docs/demo.gif) |
