@@ -8,6 +8,7 @@ authors and stay under the license of the project they come from. To have one re
 |---|---|---|---|
 | `777genius__universal-agent-plugins.jpg` | [777genius/universal-agent-plugins](https://github.com/777genius/universal-agent-plugins) | Apache-2.0 | [source](https://github.com/user-attachments/assets/33833cd2-f525-49b2-9181-5a4d643d2f5b) |
 | `activeloopai__hivemind.jpg` | [activeloopai/hivemind](https://github.com/activeloopai/hivemind) | Apache-2.0 | [source](https://raw.githubusercontent.com/activeloopai/hivemind/HEAD/docs/screenshots/codebase-graph.webp) |
+| `arynull__skillden.gif` | [arynull/skillden](https://github.com/arynull/skillden) | MIT | [source](https://raw.githubusercontent.com/arynull/skillden/HEAD/assets/demo.gif) |
 | `avalonreset__cto-legends.jpg` | [avalonreset/cto-legends](https://github.com/avalonreset/cto-legends) | MIT | [source](https://raw.githubusercontent.com/avalonreset/cto-legends/HEAD/assets/banner.webp) |
 | `DBAAZzz__skill-stow.jpg` | [DBAAZzz/skill-stow](https://github.com/DBAAZzz/skill-stow) | MIT | [source](https://raw.githubusercontent.com/DBAAZzz/skill-stow/HEAD/docs/screenshots/en/add.png) |
 | `Dimillian__CodexSkillManager.jpg` | [Dimillian/CodexSkillManager](https://github.com/Dimillian/CodexSkillManager) | MIT | [source](https://raw.githubusercontent.com/Dimillian/CodexSkillManager/HEAD/image.png) |

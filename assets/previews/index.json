@@ -69,6 +69,16 @@
   "file": "activeloopai__hivemind.jpg",
   "still": "activeloopai__hivemind.jpg"
  },
+ "arynull/skillden": {
+  "repo": "arynull/skillden",
+  "url": "https://raw.githubusercontent.com/arynull/skillden/HEAD/assets/demo.gif",
+  "alt": "skillden demo",
+  "score": 5.0,
+  "type": "image/gif",
+  "bytes": 168092,
+  "file": "arynull__skillden.gif",
+  "still": "arynull__skillden.jpg"
+ },
  "avalonreset/cto-legends": {
   "repo": "avalonreset/cto-legends",
   "url": "https://raw.githubusercontent.com/avalonreset/cto-legends/HEAD/assets/banner.webp",
